@@ -1,0 +1,65 @@
+body{
+    background-color: darkgrey;
+    height: 100px;
+    animation-name: animation;
+    animation-duration: 10s; 
+}
+
+
+.bar{
+    display: flex;
+    text-align: center;
+    padding: 5px;
+    border-radius: 20px;
+    border-style: none;
+    border-color: aliceblue;
+    background-color: none; 
+    backdrop-filter: blur(3px); 
+    -webkit-backdrop-filter: blur(3px); 
+    border: 1px solid aliceblue;
+    box-shadow: 10px aliceblue;
+    outline: none;
+    margin-left: 500px;
+    margin-top: 30px;
+}
+.bar:hover{
+    background-position: 3px;
+    backface-visibility: visible;
+    background-color: none;
+    outline: none;
+}
+@keyframes animation {
+0% {background-color: lightblue;}
+  25% {background-color:lightgrey ;}
+  50% {background-color: lightskyblue;}
+  75% {background-color:lightsalmon ;}
+  100% {background-color: lightslategrey ;}
+}
+div{
+    display: flex;
+    display: ruby-base-container;
+    color: blue;
+    margin-top: 20px;
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-image: none; 
+    backdrop-filter: blur(5px); 
+    -webkit-backdrop-filter: blur(5px); 
+    border: 1px solid aliceblue; 
+    border-style: ridge;
+    border-radius: 15px; 
+    box-shadow: 200px aliceblue; 
+    box-sizing: content-box;
+    transition: ease-in-out;
+    padding: 15px;
+    justify-content: center;
+}
+
+.last{
+    text-align: center;
+    color: darkslateblue;
+    text-decoration-style: dotted;
+    text-shadow: 5px;
+    font-style: oblique;
+    font-family: 'Courier New', Courier, monospace;
+}
